@@ -1,0 +1,73 @@
+ iframe {
+	
+height:70vh;
+width:70%;
+}
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #F4F1DE; 
+	font-family: "playfair display sc ", serif; 
+	font-size: 18px;
+}
+.protest-revolution-regular { /* la deuxième police écriture qui est que dans l' accueil  */ 
+  font-family: "Protest Revolution", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.playfair-display-sc-regular { /* la premier police d' écriture celle qui a dans tou les pages web */ 
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.playfair-display-sc-bold {
+  font-family: "Playfair Display SC", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.playfair-display-sc-black {
+  font-family: "Playfair Display SC", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.playfair-display-sc-regular-italic {
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.playfair-display-sc-bold-italic {
+  font-family: "Playfair Display SC", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.playfair-display-sc-black-italic {
+  font-family: "Playfair Display SC", serif;
+  font-weight: 900;
+  font-style: italic;
+}
+#entete-de-page {
+	padding: 30px;
+	height: 100px;
+	background-color:#1E3A5F; /* couleur de l' entete : blue foncé */
+	font-size: 32px;
+	font-weight: bold;
+	font-variant: small-caps;
+	text-align: center;
+	 color: white;
+}
+#contenu {
+	padding: 10px;
+	background-color:  #F4F1DE;/* la couleur du fond : belge */ 
+	 color: #000000;
+}
+video {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
